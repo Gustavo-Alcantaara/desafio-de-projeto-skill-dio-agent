@@ -44,7 +44,10 @@ A habilidade estabelece um processo de revisão que permite ao agente:
 
 `skills/secure-code-review/SKILL.md`
 
-[INSERIR PRINT 01 — Conteúdo do arquivo SKILL.md aberto no VS Code]
+![skill1](./images/skill1.png)\
+![skill2](./images/skill2.png)\
+![skill3](./images/skill3.png)\
+
 
 ### 2. Aplicação de exemplo com vulnerabilidades
 
@@ -65,7 +68,7 @@ O arquivo foi desenvolvido apenas para fins educacionais e de análise. Não é 
 
 **Arquivo desenvolvido:** `app.py`
 
-[INSERIR PRINT 02 — Código do app.py aberto no VS Code]
+![app](./images/app.png)\
 
 ### 3. Integração da nova habilidade ao agente
 
@@ -79,9 +82,9 @@ Foi adicionada a referência à skill Secure Code Review, incluindo sua finalida
 
 Foi documentada a nova habilidade, apresentando sua finalidade e um exemplo de solicitação que pode ser feita ao agente.
 
-[INSERIR PRINT 03 — Trecho atualizado do AGENTS.md]
+![agents](./images/agents.png)\
 
-[INSERIR PRINT 04 — Trecho atualizado da tabela de skills no README.md]
+![readme](./images/readme.png)\
 
 ---
 
@@ -99,7 +102,7 @@ O resultado esperado é a identificação dos padrões vulneráveis, explicaçã
 
 > Faça uma revisão de segurança do arquivo app.py. Identifique todas as possíveis vulnerabilidades, explique os riscos, classifique a gravidade e apresente sugestões de correção.
 
-[INSERIR PRINT 05 — Resultado do primeiro teste]
+![teste1](./images/teste1.png)\
 
 ### Teste 02 — Identificação de credenciais expostas
 
@@ -120,7 +123,8 @@ def autenticar(usuario, senha):
 
 > Analise este código em relação à segurança. Identifique os problemas, explique os riscos e apresente uma versão mais segura. Não invente vulnerabilidades que não estejam relacionadas ao código.
 
-[INSERIR PRINT 06 — Resultado do segundo teste]
+![teste2](./images/teste21.png)
+![teste22](./images/teste22.png)
 
 ---
 
