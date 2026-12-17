@@ -95,6 +95,8 @@ O agente recebe o código de exemplo presente no arquivo `app.py` e deve identif
 
 O resultado esperado é a identificação dos padrões vulneráveis, explicação dos riscos, classificação de gravidade e apresentação de recomendações de correção.
 
+**Solicitação utilizada:**
+
 > Faça uma revisão de segurança do arquivo app.py. Identifique todas as possíveis vulnerabilidades, explique os riscos, classifique a gravidade e apresente sugestões de correção.
 
 [INSERIR PRINT 05 — Resultado do primeiro teste]
@@ -105,12 +107,16 @@ Neste cenário, foi utilizado um trecho de código com credenciais diretamente d
 
 O objetivo foi verificar se o agente consegue reconhecer a exposição de credenciais e recomendar uma abordagem mais segura.
 
+**Código utilizado:**
+
 ```python
 def autenticar(usuario, senha):
     if usuario == "admin" and senha == "123456":
         return True
     return False
 ```
+
+**Solicitação utilizada:**
 
 > Analise este código em relação à segurança. Identifique os problemas, explique os riscos e apresente uma versão mais segura. Não invente vulnerabilidades que não estejam relacionadas ao código.
 
@@ -144,6 +150,8 @@ dio-agent/
 ├── CLAUDE.md
 └── README.md
 ```
+
+**Principais arquivos:**
 
 - `skills/secure-code-review/SKILL.md`: define as instruções e o processo de revisão de código seguro.
 - `app.py`: contém exemplos de código com possíveis vulnerabilidades.
